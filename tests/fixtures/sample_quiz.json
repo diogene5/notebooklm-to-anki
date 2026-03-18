@@ -1,0 +1,15 @@
+{
+  "title": "Git Quiz",
+  "questions": [
+    {
+      "question": "What is a Git commit?",
+      "answerOptions": [
+        {"text": "A snapshot of the project at a specific point in time", "isCorrect": true, "rationale": "A commit records the state of all tracked files."},
+        {"text": "A backup copy stored in the cloud", "isCorrect": false, "rationale": "Commits are local. Cloud storage requires pushing to a remote."},
+        {"text": "A branch in the repository", "isCorrect": false, "rationale": "A branch is a pointer to a commit, not a commit itself."},
+        {"text": "A file that tracks changes", "isCorrect": false, "rationale": "Git uses internal objects, not individual tracking files."}
+      ],
+      "hint": "Think of it as a save point in a video game."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Custom categories for organizing decks
+# Each key is a category name, values are keyword patterns to match
+# Matching is case-insensitive and checks both title and filename
+
+Programming:
+  - Python
+  - Git
+  - SQL
+  - JavaScript
+  - CS50
+  - Shell
+  - Bash
+  - CLI
+  - Algorithm
+
+Medicine:
+  - ACLS
+  - ECG
+  - Anatomy
+  - Pharmacology
+  - Emergency
+  - Surgery
+
+Data Science:
+  - Statistics
+  - Machine Learning
+  - Dashboard
+  - Power BI
+  - Pandas
+  - Visualization

@@ -1,0 +1,8 @@
+{
+  "title": "Git Basics",
+  "cards": [
+    {"front": "What command initializes a Git repository?", "back": "git init"},
+    {"front": "What does `git status` show?", "back": "Shows the working tree status - modified, staged, and untracked files."},
+    {"front": "How do you stage all changes?", "back": "git add . (or git add -A for all files including deletions)"}
+  ]
+}
